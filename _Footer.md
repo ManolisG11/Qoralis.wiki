@@ -1,0 +1,1 @@
+## ©manolisg11 2025 Qoralis
